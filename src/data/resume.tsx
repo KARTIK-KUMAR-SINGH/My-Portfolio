@@ -26,6 +26,26 @@ export const DATA = {
     "I'm an Electronics & Communication Engineering student at [Siddaganga Institute of Technology](/#education). I like taking an idea all the way from circuit to working robot: wiring sensors, writing firmware, training vision models and running them on boards like the Raspberry Pi and NVIDIA Jetson.\n\nI've won [5 first places](/#hackathons) at hackathons and robotics competitions, led my team in the [e-Yantra Robotics Competition](/#work), and my team was selected for the ISRO Robotics Challenge (IRoC-U 2026). My goal is to build low-cost, edge-based systems that solve real problems, and to work on AI and robotics at places like NVIDIA.",
   avatarUrl: "/me.jpg",
 
+  // Words typed one after another in the hero.
+  roles: ["robots", "embedded systems", "edge AI", "computer vision"],
+
+  // Big numbers under the hero.
+  stats: [
+    { value: 5, suffix: "×", label: "1st places" },
+    { value: 30, suffix: "+", label: "competitions" },
+    { value: 8, suffix: "", label: "projects built" },
+    { value: 216, suffix: "", label: "LeetCode solved" },
+  ],
+
+  // Skills grouped into boxes.
+  skillGroups: [
+    { title: "robotics", items: ["ROS 2", "Gazebo", "Line followers", "Robotic arms", "LiDAR"] },
+    { title: "ai_vision", items: ["OpenCV", "YOLOv8", "TensorFlow / Keras", "ONNX", "Edge AI"] },
+    { title: "embedded", items: ["NVIDIA Jetson", "Raspberry Pi", "ESP32", "Arduino", "Embedded C"] },
+    { title: "languages", items: ["Python", "C", "C++", "Java", "JavaScript"] },
+    { title: "tools", items: ["KiCad", "Fusion 360", "3D Printing", "FastAPI", "Flask", "Git"] },
+  ],
+
   // Short highlight chips shown under your name.
   highlights: [
     "5× 1st Place",
