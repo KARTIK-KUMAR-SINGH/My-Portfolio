@@ -72,7 +72,7 @@ export function Reveal({ children, className = "", delay = 0 }: { children: Reac
 }
 
 // Your photo; shows your initials until you add public/me.jpg.
-export function Avatar({ src, initials }: { src: string; initials: string }) {
+export function Avatar({ src, initials, className = "size-20 rounded-xl text-xl" }: { src: string; initials: string; className?: string }) {
   const [ok, setOk] = useState(true);
   const img = useRef<HTMLImageElement>(null);
   useEffect(() => {
@@ -80,9 +80,9 @@ export function Avatar({ src, initials }: { src: string; initials: string }) {
     if (img.current && img.current.complete && img.current.naturalWidth === 0) setOk(false);
   }, []);
   return (
-    <div className="relative size-16 shrink-0 overflow-hidden rounded-xl border border-acc/40 bg-ink shadow-[0_0_24px_-6px_#86ff5c]">
+    <div className={`relative shrink-0 overflow-hidden ${className} border`}>
       {ok && <img ref={img} src={src} alt="" className="absolute inset-0 h-full w-full object-cover" onError={() => setOk(false)} />}
-      {!ok && <div className="flex h-full w-full items-center justify-center font-mono text-lg font-bold text-acc">{initials}</div>}
+      {!ok && <div className="flex h-full w-full items-center justify-center font-mono font-bold text-acc">{initials}</div>}
     </div>
   );
 }

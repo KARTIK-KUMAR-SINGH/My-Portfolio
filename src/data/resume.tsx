@@ -21,13 +21,13 @@ export const DATA = {
   location: "Tumakuru, Karnataka, India",
   locationLink: "https://www.google.com/maps/place/Tumakuru",
   description:
-    "ECE student who builds robots, embedded systems and edge AI. eYRC 2026 team leader and selected for ISRO's IRoC-U 2026.",
+    "I train AI models and put them to work inside robots and edge devices. eYRC 2026 team leader, selected for ISRO's IRoC-U 2026.",
   summary:
     "I'm an Electronics & Communication Engineering student at [Siddaganga Institute of Technology](/#education). I like taking an idea all the way from circuit to working robot: wiring sensors, writing firmware, training vision models and running them on boards like the Raspberry Pi and NVIDIA Jetson.\n\nI've won [5 first places](/#hackathons) at hackathons and robotics competitions, led my team in the [e-Yantra Robotics Competition](/#work), and my team was selected for the ISRO Robotics Challenge (IRoC-U 2026). My goal is to build low-cost, edge-based systems that solve real problems, and to work on AI and robotics at places like NVIDIA.",
   avatarUrl: "/me.jpg",
 
   // Words typed one after another in the hero.
-  roles: ["robots", "embedded systems", "edge AI", "computer vision"],
+  roles: ["edge AI systems", "computer vision models", "intelligent robots", "deep learning apps"],
 
   // Big numbers under the hero.
   stats: [
@@ -39,12 +39,21 @@ export const DATA = {
 
   // Skills grouped into boxes.
   skillGroups: [
-    { title: "robotics", items: ["ROS 2", "Gazebo", "Line followers", "Robotic arms", "LiDAR"] },
-    { title: "ai_vision", items: ["OpenCV", "YOLOv8", "TensorFlow / Keras", "ONNX", "Edge AI"] },
-    { title: "embedded", items: ["NVIDIA Jetson", "Raspberry Pi", "ESP32", "Arduino", "Embedded C"] },
+    { title: "ai_ml", items: ["Deep Learning", "Machine Learning", "TensorFlow / Keras", "EfficientNet", "Transfer Learning"] },
+    { title: "computer_vision", items: ["OpenCV", "YOLOv8", "Object Detection", "Image Classification", "Crowd Analysis"] },
+    { title: "edge_ai", items: ["NVIDIA Jetson", "Raspberry Pi", "ONNX", "Model Optimisation", "FastAPI", "Flask"] },
+    { title: "robotics", items: ["ROS 2", "Gazebo", "Robotic Arms", "Line Followers", "LiDAR"] },
+    { title: "embedded", items: ["ESP32", "Arduino", "Embedded C", "Sensors", "KiCad"] },
     { title: "languages", items: ["Python", "C", "C++", "Java", "JavaScript"] },
-    { title: "tools", items: ["KiCad", "Fusion 360", "3D Printing", "FastAPI", "Flask", "Git"] },
   ],
+
+  // The three things you focus on (shown in the About section).
+  focus: [
+    { title: "Artificial Intelligence", text: "Training deep learning and machine learning models for real problems like disease detection and air quality prediction." },
+    { title: "Computer Vision & Edge AI", text: "Running detection models on Jetson and Raspberry Pi, with no cloud needed." },
+    { title: "Robotics", text: "Giving AI a body: ROS 2 robots, robotic arms and autonomous navigation." },
+  ],
+
 
   // Short highlight chips shown under your name.
   highlights: [
@@ -185,6 +194,7 @@ export const DATA = {
   projects: [
     {
       title: "AI Smart Guidance Cane",
+      tag: "AI + Robotics",
       href: "",
       dates: "2026",
       active: true,
@@ -197,6 +207,7 @@ export const DATA = {
     },
     {
       title: "Smart CCTV – Crowd Monitoring",
+      tag: "AI · Vision",
       href: "",
       dates: "2025",
       active: true,
@@ -208,19 +219,8 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Smart Farming Robot",
-      href: "",
-      dates: "2025",
-      active: true,
-      description:
-        "Low-cost robot that detects crops with a YOLOv8 model (optimised with ONNX) running on a Raspberry Pi, and handles them with a servo robotic arm. Includes live video streaming through Flask.",
-      technologies: ["Python", "YOLOv8", "ONNX", "OpenCV", "Flask", "Raspberry Pi", "Servos"],
-      links: [],
-      image: "/projects/farming-robot.svg",
-      video: "",
-    },
-    {
       title: "Mango Flower Disease Detection",
+      tag: "AI · Deep Learning",
       href: "https://github.com/KARTIK-KUMAR-SINGH/Mango-Flower-Disease-Detection-and-Prediction-Deep-Learning-Project",
       dates: "2026",
       active: true,
@@ -238,31 +238,21 @@ export const DATA = {
       video: "",
     },
     {
-      title: "ESP-NOW Wireless Robotic Arm",
+      title: "Smart Farming Robot",
+      tag: "AI + Robotics",
       href: "",
-      dates: "2026",
+      dates: "2025",
       active: true,
       description:
-        "A 5-DOF robotic arm controlled wirelessly with a joystick. Commands travel over ESP-NOW from an ESP8266 to an Arduino Mega that drives the servos.",
-      technologies: ["Arduino Mega", "ESP8266", "ESP-NOW", "Servos", "Embedded C"],
+        "Low-cost robot that detects crops with a YOLOv8 model (optimised with ONNX) running on a Raspberry Pi, and handles them with a servo robotic arm. Includes live video streaming through Flask.",
+      technologies: ["Python", "YOLOv8", "ONNX", "OpenCV", "Flask", "Raspberry Pi", "Servos"],
       links: [],
-      image: "/projects/robotic-arm.svg",
-      video: "",
-    },
-    {
-      title: "Cardiac Emergency Response System",
-      href: "",
-      dates: "2026",
-      active: true,
-      description:
-        "Prototype wearable with a chest band and a wrist band, each on an ESP32 (ECG, heart rate / SpO2 and motion sensors). They send data over BLE to a Flutter app that fuses the readings, sends GPS alerts and gives CPR guidance.",
-      technologies: ["ESP32", "BLE", "Flutter", "Sensor Fusion", "ECG"],
-      links: [],
-      image: "/projects/cardiac.svg",
+      image: "/projects/farming-robot.svg",
       video: "",
     },
     {
       title: "AirGuardian AI",
+      tag: "AI · ML",
       href: "",
       dates: "",
       active: true,
@@ -275,6 +265,7 @@ export const DATA = {
     },
     {
       title: "Smart Cleaning Robot",
+      tag: "Robotics",
       href: "",
       dates: "2026 – in progress",
       active: true,
@@ -283,6 +274,32 @@ export const DATA = {
       technologies: ["ROS 2", "LiDAR", "Autonomous Navigation"],
       links: [],
       image: "/projects/cleaning-robot.svg",
+      video: "",
+    },
+    {
+      title: "ESP-NOW Wireless Robotic Arm",
+      tag: "Robotics",
+      href: "",
+      dates: "2026",
+      active: true,
+      description:
+        "A 5-DOF robotic arm controlled wirelessly with a joystick. Commands travel over ESP-NOW from an ESP8266 to an Arduino Mega that drives the servos.",
+      technologies: ["Arduino Mega", "ESP8266", "ESP-NOW", "Servos", "Embedded C"],
+      links: [],
+      image: "/projects/robotic-arm.svg",
+      video: "",
+    },
+    {
+      title: "Cardiac Emergency Response System",
+      tag: "Embedded",
+      href: "",
+      dates: "2026",
+      active: true,
+      description:
+        "Prototype wearable with a chest band and a wrist band, each on an ESP32 (ECG, heart rate / SpO2 and motion sensors). They send data over BLE to a Flutter app that fuses the readings, sends GPS alerts and gives CPR guidance.",
+      technologies: ["ESP32", "BLE", "Flutter", "Sensor Fusion", "ECG"],
+      links: [],
+      image: "/projects/cardiac.svg",
       video: "",
     },
   ],

@@ -52,14 +52,14 @@ export default function CircuitBg() {
     const draw = () => {
       ctx.clearRect(0, 0, w, h);
       for (const tr of traces) {
-        const rgb = tr.cyan ? "56,225,255" : "134,255,92";
+        const rgb = tr.cyan ? "160,140,255" : "77,184,255";
         ctx.strokeStyle = `rgba(${rgb},0.13)`; ctx.lineWidth = 1.2; ctx.shadowBlur = 0;
         ctx.beginPath(); ctx.moveTo(tr.pts[0][0], tr.pts[0][1]);
         for (let i = 1; i < tr.pts.length; i++) ctx.lineTo(tr.pts[i][0], tr.pts[i][1]);
         ctx.stroke();
         for (const p of [tr.pts[0], tr.pts[tr.pts.length - 1]]) {
           ctx.beginPath(); ctx.arc(p[0], p[1], 2.6, 0, Math.PI * 2);
-          ctx.fillStyle = "#05080a"; ctx.fill();
+          ctx.fillStyle = "#050810"; ctx.fill();
           ctx.strokeStyle = `rgba(${rgb},0.4)`; ctx.stroke();
         }
         const [px, py] = pointAt(tr, tr.t);

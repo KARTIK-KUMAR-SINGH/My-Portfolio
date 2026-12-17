@@ -15,6 +15,7 @@ Change text there, save, and the site updates.
 1. Save a square photo as `me.jpg`.
 2. Put it in the `public` folder.
    (Until you do, the site shows your initials "KS".)
+   The name must be exactly `me.jpg`, all small letters. The photo shows in the top terminal box and large in the About section.
 
 **Add project photos (strongly recommended)**
 1. Put photos in `public/projects/`, e.g. `public/projects/smart-cctv.jpg`.
